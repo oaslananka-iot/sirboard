@@ -1,4 +1,5 @@
 version: 1
+# A comment to start a pull request check.
 mode: enforce
 releaseMode: prototype
 projects:
