@@ -27,3 +27,5 @@ report:
   json: boardreadyops.findings.json
   markdown: boardreadyops.report.md
   html: boardreadyops.report.html
+
+# hosted check trial
